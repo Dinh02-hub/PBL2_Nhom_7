@@ -1,0 +1,27 @@
+NV001,Nguyen Van A,dau bep,0912345678,12/01/2022,Thu 2-Sang | Thu 4-Toi
+NV002,Tran Thi B,quan ly,0987654321,15/02/2022,Thu 6-Chieu | Thu 7-Sang
+NV003,Dinh Ngoc Long,pho giam doc,0914110909,02/12/2022,
+NV004,Pham Thi D,dau bep,0922333444,12/04/2022,Thu 3-Sang | Thu 6-Toi
+NV005,Hoang Van E,bao ve,0933444555,05/05/2022,Thu 2-Toi | Thu 7-Sang
+NV006,Nguyen Thi F,thu ngan,0944555666,18/06/2022,Thu 4-Sang | Thu 6-Chieu
+NV007,Tran Van G,quan ly,0955666777,25/06/2022,Thu 2-Sang | Thu 5-Chieu
+NV008,Do Thi H,thu ngan,0966777888,10/07/2022,Thu 3-Chieu | Thu 7-Toi
+NV009,Vu Van I,bao ve,0977888999,14/07/2022,Thu 2-Sang | Thu 6-Toi
+NV010,Nguyen Van J,thu ngan,0988999000,01/08/2022,Thu 4-Sang | Thu 5-Toi
+NV011,Dinh Ngoc Thinh,giam doc,0899477009,10/10/2025,
+NV012,Pham Van L,bao ve,0923456002,22/09/2022,Thu 2-Toi | Thu 6-Sang
+NV013,Tran Thi M,phuc vu,0934567003,30/09/2022,Thu 4-Chieu | Thu 7-Sang
+NV014,Nguyen Van N,quan ly,0945678004,05/10/2022,Thu 2-Sang | Thu 5-Toi
+NV015,Hoang Thi O,phuc vu,0956789005,20/10/2022,Thu 3-Sang | Thu 6-Chieu
+NV016,Do Van P,phuc vu,0967890006,02/11/2022,Thu 4-Toi | Thu 7-Sang
+NV017,Vu Thi Q,bao ve,0978901007,18/11/2022,Thu 2-Sang | Thu 5-Chieu
+NV018,Nguyen Van R,pha che,0989012008,25/11/2022,Thu 3-Toi | Thu 6-Sang
+NV019,Le Thi S,quan ly,0910123009,10/12/2022,Thu 2-Chieu | Thu 5-Sang
+NV020,Tran Van T,pha che,0921234010,15/01/2023,Thu 4-Sang | Thu 6-Chieu
+NV021,Pham Thi U,bao ve,0932345011,22/01/2023,Thu 3-Sang | Thu 7-Toi
+NV022,Dinh Ngoc Thinh,dau bep,0899488008,25/10/2025,Thu 2-Sang | Thu 3-Sang | Thu 4-Sang
+NV023,Vo Nhat Hoang Lam,giam doc,0899477009,07/10/2025,Chu Nhat-Sang
+NV024,Le Anh Tien,giam doc,0914110909,01/04/2025,Thu 2-Sang | Thu 7-Sang | Thu 7-Toi
+NV025,Nguyen Bao Ngoc,thu ngan,0772575739,20/08/2025,Thu 6-Sang | Thu 7-Sang | Chu Nhat-Sang
+NV026,Duong Tan Khoi,bao ve,0824254241,26/10/2025,Thu 2-Toi | Thu 3-Toi | Chu Nhat-Toi
+NV027,Nguyen Bao Ngoc,giam doc,0762686369,28/10/2025,Thu 7-Chieu

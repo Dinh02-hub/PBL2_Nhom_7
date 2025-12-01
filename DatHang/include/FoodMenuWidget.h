@@ -1,0 +1,4 @@
+#ifndef FOODMENUWIDGET_H
+#define FOODMENUWIDGET_H
+
+#endif // FOODMENUWIDGET_H
